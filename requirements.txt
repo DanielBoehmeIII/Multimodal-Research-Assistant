@@ -1,0 +1,34 @@
+# Core dependencies
+python-dotenv>=1.0.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-google-genai>=0.0.6
+langchain-community>=0.0.20
+chromadb>=0.4.22
+faiss-cpu>=1.7.4
+pymupdf>=1.23.0
+pymupdf4llm>=0.0.11
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Vision models
+transformers>=4.35.0
+torch>=2.1.0
+accelerate>=0.25.0
+llava-next>=0.1.0
+
+# Web UI
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.66.0
+openai>=1.6.0
+google-generativeai>=0.3.0
+
+# PDF processing
+pdfplumber>=0.10.0
+pypdf>=3.17.0
+
